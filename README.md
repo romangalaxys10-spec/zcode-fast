@@ -36,3 +36,7 @@ Plugin Marketplace**, paste the folder path, install *Fast Mode*.
 ## License
 
 MIT.
+
+
+## 8 Dec 2026
+- Escalation names `/smart`. New swarm / form / full pipeline is not fast-path. Locked orchestra one-shot only.
